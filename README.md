@@ -18,6 +18,7 @@ A list of models will appear. Pick one of these (they are all **free**):
 
 - ✅ **DeepSeek V4.1 Flash Free**
 - ✅ **Muse Ember 1.1 Free**
+- ✅ **MiMo-V2.6-Flash Free**
 
 ## Step 3 — Copy and paste this into the chat
 
