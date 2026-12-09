@@ -26,6 +26,10 @@ the user in one plain sentence before doing it.
 7. Report what was installed and where, then tell the user:
    "All done! Close OpenCode and open it again. Every project you open now has your
    Backend Hacker assistant ready."
+8. Download the deploy skill from this same repository:
+   - `DEPLOY-SKILL.md` -> save as `~/.config/opencode/DEPLOY-SKILL.md`
+   This teaches the assistant how to publish the user's finished apps later
+   (one API call to the challenge backend — the user never needs a Vercel account).
 
 ## Rules
 
