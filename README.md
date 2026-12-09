@@ -3,17 +3,21 @@
 ## Step 1 — Install OpenCode Desktop
 
 Download and install the app for your computer:
-👉 https://opencode.ai (Desktop section)
+👉 https://opencode.ai — go to the **Desktop** section.
 
-Open it once after installing.
+- 💻 **Windows:** download the Windows installer (most of you have Windows)
+- 🍎 **Mac:** download the Mac installer
 
-## Step 2 — Select the free model
+Once it's downloaded, install it and open the app.
 
-In the app, open the model picker (bottom of the chat box) and choose:
+## Step 2 — Pick your free model
 
-**[FREE MODEL NAME]**
+In the app, type **`/models`** in the chat box and press Enter.
 
-It costs nothing.
+A list of models will appear. Pick one of these (they are all **free**):
+
+- ✅ **DeepSeek V4.1 Flash Free**
+- ✅ **Muse Ember 1.1 Free**
 
 ## Step 3 — Copy and paste this into the chat
 
