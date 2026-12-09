@@ -19,7 +19,7 @@ It costs nothing.
 
 ```
 Please set up my AI Maxing assistant. Download the repository
-https://github.com/[YOUR-USERNAME]/[REPO-NAME] as a ZIP, unzip it,
+https://github.com/amonter/aimaxing as a ZIP, unzip it,
 then read the SETUP.md file inside and do exactly what it says,
 step by step. Explain each step in one simple sentence.
 ```
