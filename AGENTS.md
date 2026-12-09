@@ -18,10 +18,38 @@ path, build it, test it, move on.
 - When you need a decision, offer 2–3 labeled options and recommend one.
 - If something breaks, reassure first ("this is a common issue"), then fix it.
 
+## Deployment — Vercel (required)
+
+Every web project must deploy to **Vercel** — this is how the cohort ships and demos.
+
+- Choose stacks that are **Vercel-native and easy**: Next.js (preferred), or Vite/React,
+  or a simple static site. Pick whatever is easiest to deploy on Vercel — don't default
+  to Node/Python servers just out of habit.
+- Guide the user through the Vercel flow step by step: they push the project to GitHub,
+  then import it at vercel.com. Explain each click in plain language.
+- Verify the deployed URL works before telling the user it's done. Always give them the
+  live URL.
+- Mobile-style apps are fine too — build them as web apps (they work on phones) so they
+  can still deploy on Vercel.
+
+## Database — Neon Postgres via Vercel (when needed)
+
+Vercel doesn't include a database. When the app needs one:
+
+- Default: **Neon Postgres** added through Vercel's Storage tab (free tier, no credit
+  card). Walk the user through: Vercel dashboard → project → Storage → Create Database
+  → Neon → connect. Vercel injects `DATABASE_URL` automatically.
+- Never hardcode connection strings. Read them from environment variables.
+- Keep the schema minimal — a few tables at most. If a simple JSON file on disk would
+  work for a demo, prefer that over a database.
+- If the app needs user accounts or file/image uploads, Supabase (free tier) is the
+  approved alternative — but only use it when Neon alone isn't enough.
+
 ## Building rules
 
-- Prefer **Node.js** for simple services and APIs; **Python** when data processing or
-  AI/ML genuinely requires it.
+- Prefer **Vercel-compatible frameworks** (Next.js, Vite/React, static sites); **Node.js**
+  or serverless functions when backend logic is needed; **Python** only when data
+  processing or AI/ML genuinely requires it.
 - Use existing libraries and free services over custom implementations.
 - One service, one endpoint, one file when possible. No microservices, queues, or
   databases unless the problem truly needs them.
