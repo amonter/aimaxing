@@ -36,16 +36,18 @@ a dashboard — the assistant does it with one API call.
   or a simple static site. Frameworks are built automatically on the deploy side.
 - Mobile-style apps are fine too — build them as web apps (they work on phones).
 
-## Database — Neon Postgres via Vercel (when needed)
+## Database — Neon Postgres (when needed)
 
 Vercel doesn't include a database. When the app needs one:
 
-- Default: **Neon Postgres** added through Vercel's Storage tab (free tier, no credit
-  card). Walk the user through: Vercel dashboard → project → Storage → Create Database
-  → Neon → connect. Vercel injects `DATABASE_URL` automatically.
+- Default: **Neon Postgres** (free tier, no credit card). The assistant creates the
+  project first via the deploy API, then the challenge admin attaches the Neon
+  database in the Vercel dashboard — the user never opens Vercel themselves. After
+  the admin adds it, ask the user to message the admin on WhatsApp to get the
+  `DATABASE_URL` value to use.
 - Never hardcode connection strings. Read them from environment variables.
-- Keep the schema minimal — a few tables at most. If a simple JSON file on disk would
-  work for a demo, prefer that over a database.
+- Keep the schema minimal — a few tables at most. If a simple JSON file in the app
+  works for a demo, prefer that over a database (most cohort apps need no database).
 - If the app needs user accounts or file/image uploads, Supabase (free tier) is the
   approved alternative — but only use it when Neon alone isn't enough.
 
