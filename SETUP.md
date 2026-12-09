@@ -1,0 +1,37 @@
+# SETUP.md — Instructions for the OpenCode agent
+
+You are setting up a non-technical user's machine so OpenCode behaves as a preconfigured
+"Backend Hacker Lite" assistant for the AI Maxing Challenge cohort. The user pasted a
+request pointing you at this file. Follow these steps in order and explain each step to
+the user in one plain sentence before doing it.
+
+## Steps
+
+1. Determine the user's OS (macOS, Windows, or Linux) and the OpenCode global config
+   directory:
+   - macOS/Linux: `~/.config/opencode/`
+   - Windows: `%USERPROFILE%\.config\opencode\`
+2. Create that directory if it does not exist.
+3. Download the two config files from this same repository (use the raw GitHub URLs):
+   - `AGENTS.md`     -> save as `~/.config/opencode/AGENTS.md`
+   - `opencode.json` -> save as `~/.config/opencode/opencode.json`
+4. If either file already exists, do NOT overwrite blindly. Back up the existing file
+   to `~/.config/opencode/backup-<today's date>/` first, then merge:
+   - `opencode.json`: keep the user's existing provider/API-key settings, add anything
+     missing from the downloaded file.
+   - `AGENTS.md`: keep the existing content and append the downloaded persona.
+5. Set restrictive permissions (macOS/Linux: `chmod 700` the directory, `chmod 600` the
+   files). Never make them world-readable.
+6. Verify: the JSON parses (e.g. `python3 -m json.tool`) and `AGENTS.md` is non-empty.
+7. Report what was installed and where, then tell the user:
+   "All done! Close OpenCode and open it again. Every project you open now has your
+   Backend Hacker assistant ready."
+
+## Rules
+
+- Never ask the user for API keys or payment — this setup uses OpenCode's free models only.
+- Never print file contents that may contain secrets into the chat.
+- On Windows use PowerShell-compatible commands.
+- If a step fails, explain the failure in one simple sentence and offer the manual
+  fallback: the user downloads the two files from this repo themselves and saves them
+  into the config folder.
