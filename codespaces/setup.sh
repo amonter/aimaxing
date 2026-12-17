@@ -45,7 +45,7 @@ cat > ~/.config/opencode/opencode.json <<EOF
   "\\$schema": "https://opencode.ai/config.json",
   "providers": {
     "agent-a": {
-      "npm": "@ai-sdk/openai-compatible",
+      "package": "@opencode/ai/providers/openai-compatible",
       "name": "Agent A",
       "options": {
         "baseURL": "${BASE_URL}",
