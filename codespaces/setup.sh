@@ -52,10 +52,9 @@ cat > ~/.config/opencode/opencode.json <<EOF
     "agent-a": {
       "name": "Agent A",
       "package": "@opencode/ai/providers/openai-compatible",
-      "env": ["AGENT_A_API_KEY"],
       "settings": {
         "baseURL": "${BASE_URL}",
-        "apiKey": "{env:AGENT_A_API_KEY}"
+        "apiKey": "${API_KEY}"
       },
       "discovery": { "format": "openai" },
       "models": {
