@@ -36,6 +36,10 @@ fi
 # --- Step 2: configure the agent -----------------------------
 echo "  Step 3/3: Configuring the aimaxing-builder agent..."
 mkdir -p ~/.config/opencode
+if [ -f ~/.config/opencode/opencode.json ]; then
+  cp ~/.config/opencode/opencode.json ~/.config/opencode/opencode.json.backup
+  echo "    (your previous OpenCode config was backed up to opencode.json.backup)"
+fi
 cat > ~/.config/opencode/opencode.json <<EOF
 {
   "\\$schema": "https://opencode.ai/config.json",
