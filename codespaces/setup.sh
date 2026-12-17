@@ -33,6 +33,10 @@ else
   export PATH="$HOME/.opencode/bin:$PATH"
 fi
 
+# make the key available to OpenCode in every future terminal
+grep -q AGENT_A_API_KEY ~/.bashrc 2>/dev/null || echo "export AGENT_A_API_KEY='$API_KEY'" >> ~/.bashrc
+export AGENT_A_API_KEY="$API_KEY"
+
 # --- Step 2: configure the agent -----------------------------
 echo "  Step 3/3: Configuring the aimaxing-builder agent..."
 mkdir -p ~/.config/opencode
@@ -42,32 +46,23 @@ if [ -f ~/.config/opencode/opencode.json ]; then
 fi
 cat > ~/.config/opencode/opencode.json <<EOF
 {
-  "\\$schema": "https://opencode.ai/config.json",
+  "\$schema": "https://opencode.ai/config.json",
+  "model": "agent-a/aimaxing-builder",
   "providers": {
     "agent-a": {
-      "package": "@opencode/ai/providers/openai-compatible",
       "name": "Agent A",
-      "options": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "env": ["AGENT_A_API_KEY"],
+      "settings": {
         "baseURL": "${BASE_URL}",
-        "apiKey": "${API_KEY}"
+        "apiKey": "{env:AGENT_A_API_KEY}"
       },
+      "discovery": { "format": "openai" },
       "models": {
         "aimaxing-builder": {
-          "name": "aimaxing-builder",
-          "family": "openai",
-          "capabilities": { "tools": true, "input": ["text", "image"], "output": ["text"] },
-          "limit": { "context": 128000, "output": 4096 }
+          "name": "aimaxing-builder"
         }
       }
-    }
-  },
-  "agents": {
-    "aimaxing-builder": {
-      "description": "AI Maxing Challenge builder — builds and ships your app",
-      "mode": "all",
-      "model": "agent-a/aimaxing-builder",
-      "temperature": 0.7,
-      "permission": { "read": "allow", "edit": "allow", "bash": "allow", "webfetch": "allow" }
     }
   }
 }
@@ -81,8 +76,9 @@ if [ "$STATUS" = "200" ]; then
   echo "   ✅ SETUP COMPLETE!"
   echo ""
   echo "   Next steps:"
-  echo "   1. Type this and press Enter:   opencode"
-  echo "   2. Inside it, type:             @aimaxing-builder"
+  echo "   1. Close any open opencode, then type:   opencode"
+  echo "   2. Inside it, pick the model:            agent-a/aimaxing-builder"
+  echo "      (type /models and look for Agent A)"
   echo "   3. Tell it what app you want to build!"
   echo ""
   echo "   If anything breaks, post in the WhatsApp group."
