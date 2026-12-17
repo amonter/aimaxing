@@ -1,5 +1,15 @@
 # AI Maxing — Get Your AI Builder (5 minutes)
 
+> ## 💻 Old or slow laptop? (or OpenCode won't install)
+>
+> If your laptop is old, has little memory, or OpenCode won't install on your
+> Windows machine — **you don't need to install anything.** As long as you have
+> an up-to-date Chrome browser, you can use GitHub Codespaces instead. It runs
+> in your browser, nothing to install on your computer.
+>
+> 👉 Follow the **[Codespaces guide](codespaces/README.md)** instead of Steps 1–3 below.
+> It's the same builder, the same experience — just in the browser.
+
 ## Step 1 — Install OpenCode Desktop
 
 Download and install the app for your computer:
