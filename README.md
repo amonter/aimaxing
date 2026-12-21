@@ -10,6 +10,17 @@
 > 👉 Follow the **[Codespaces guide](codespaces/README.md)** instead of Steps 1–3 below.
 > It's the same builder, the same experience — just in the browser.
 
+> ## 🔧 Free models out of tokens? (Windows)
+>
+> If OpenCode says the free models are out of tokens or stopped working, run
+> this one line in PowerShell and you'll get **AI Maxing Builder** with credits:
+>
+> ```powershell
+> irm https://raw.githubusercontent.com/amonter/aimaxing/main/windows-setup.ps1 | iex
+> ```
+>
+> Full instructions: **[Windows fix guide](WINDOWS-FIX.md)**
+
 ## Step 1 — Install OpenCode Desktop
 
 Download and install the app for your computer:
