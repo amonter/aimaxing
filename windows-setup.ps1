@@ -18,6 +18,15 @@ Write-Host ""
 # --- Step 1: install OpenCode if missing ---------------------
 Write-Host "  Step 1/3: Checking for OpenCode..."
 $oc = Get-Command opencode -ErrorAction SilentlyContinue
+if (-not $oc) {
+    # also check common install locations in case it's installed but not on PATH
+    $common = @(
+        (Join-Path $env:USERPROFILE ".opencode\bin\opencode.exe"),
+        (Join-Path $env:LOCALAPPDATA "Programs\opencode\opencode.exe"),
+        (Join-Path $env:APPDATA "npm\opencode.cmd")
+    ) | Where-Object { Test-Path $_ }
+    if ($common) { $oc = $common[0] }
+}
 if ($oc) {
     Write-Host "    OK - OpenCode already installed." -ForegroundColor Green
 } else {
