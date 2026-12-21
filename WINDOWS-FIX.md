@@ -34,3 +34,17 @@ irm https://raw.githubusercontent.com/amonter/aimaxing/main/windows-setup.ps1 | 
 - This works on any Windows 10/11 machine — no special requirements.
 - Your old OpenCode settings are backed up to `opencode.json.backup` automatically.
 - The script is safe to run more than once.
+
+## Already have OpenCode installed but the setup script wants to reinstall?
+
+If the setup script says it's installing OpenCode again (or fails to detect your
+existing OpenCode Desktop app), don't reinstall — just run this **config-only**
+version instead. It does the same setup but touches nothing else:
+
+```powershell
+irm https://raw.githubusercontent.com/amonter/aimaxing/main/windows-config-only.ps1 | iex
+```
+
+It only writes the Agent A configuration file. Then close OpenCode completely
+(check the system tray near the clock — quit it there too), reopen it, and pick
+**agent-a/aimaxing-builder** in `/models`.
