@@ -1,5 +1,9 @@
 # AI Maxing — Get Your AI Builder (5 minutes)
 
+> 📣 **Partner / demo day:** see **[PROJECTS.md](PROJECTS.md)** — every app the
+> cohort has shipped, what it does, why it's different, and the agentic service it
+> can expose.
+
 > ## 💻 Old or slow laptop? (or OpenCode won't install)
 >
 > If your laptop is old, has little memory, or OpenCode won't install on your
