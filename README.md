@@ -3,6 +3,9 @@
 > 📣 **Partner / demo day:** see **[PROJECTS.md](PROJECTS.md)** — every app the
 > cohort has shipped, what it does, why it's different, and the agentic service it
 > can expose.
+>
+> 🤝 **Girls — next step:** read **[COLLAB.md](COLLAB.md)** — what your app can give
+> other agents, how it can work with the other apps, and 5 questions for you.
 
 > ## 💻 Old or slow laptop? (or OpenCode won't install)
 >
