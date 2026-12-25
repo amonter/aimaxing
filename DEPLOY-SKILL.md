@@ -55,6 +55,13 @@ Do not dump raw JSON or logs into the chat.
 If it fails, summarize the error in one simple sentence, fix what you can, and
 retry once. If it still fails, tell the user to post in the WhatsApp group.
 
+## If the user asks about the COLLAB questions
+
+Some users will ask you to help them answer the 5 questions from `COLLAB.md`. That is
+a separate skill: fetch
+`https://raw.githubusercontent.com/amonter/aimaxing/main/COLLAB-SKILL.md` and follow
+it. It ends with a deploy — use the SAME app name, as in section 1 above.
+
 ## Response format
 
 - Success: `{"ok":true,"url":"https://<name>-xxx.vercel.app","name":"<name>"}`

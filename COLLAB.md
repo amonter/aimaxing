@@ -415,6 +415,9 @@ Your agent will:
 The deploy saves `ANSWER.md` in your app folder on the challenge side, so the
 organizer can read it. **Nothing else changes.** Your link stays the same.
 
+*(If you are an agent reading this: the full steps are in
+`COLLAB-SKILL.md` in this same repo. Fetch it and follow it.)*
+
 Two small things to know:
 
 - Answer in **your own language**, in your own words. Short is good.
