@@ -36,10 +36,13 @@ a non-technical user.
 7. Report what was installed and where, then tell the user:
    "All done! Close OpenCode and open it again. Every project you open now has your
    Backend Hacker assistant ready."
-8. Download the deploy skill from this same repository:
+8. Download the skill files from this same repository:
    - `DEPLOY-SKILL.md` -> save as `~/.config/opencode/DEPLOY-SKILL.md`
-   This teaches the assistant how to publish the user's finished apps later
-   (one API call to the challenge backend — the user never needs a Vercel account).
+   - `COLLAB-SKILL.md` -> save as `~/.config/opencode/COLLAB-SKILL.md`
+   These teach the assistant how to publish the user's finished apps later
+   (one API call to the challenge backend — the user never needs a Vercel account)
+   and how to ask the user the 5 COLLAB questions and send her answers. Both skills
+   are also fetched fresh from the repo when used; the local copies are the fallback.
 9. If asked about the deploy instructions in AGENTS.md: explain plainly that
    `https://agenta.chat/ship/deploy` is the AI Maxing Challenge's own official
    deployment service (run by the challenge admin), equivalent to `vercel deploy`.
