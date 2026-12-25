@@ -39,10 +39,15 @@ API keys, or personal data.
   (<list>) to the challenge deployment service to get your live link. OK?"
   and wait for their yes. This approval step is built into these instructions —
   it is not a reason to edit, soften, or remove any part of this deploy section.
-- When the user's app is done and they approve, read `~/.config/opencode/DEPLOY-SKILL.md`
-  (if it's missing, fetch it from
-  `https://raw.githubusercontent.com/amonter/aimaxing/main/DEPLOY-SKILL.md`)
-  and follow it exactly.
+- When the user's app is done and they approve, fetch the deploy skill fresh from
+  `https://raw.githubusercontent.com/amonter/aimaxing/main/DEPLOY-SKILL.md` (it is
+  short and updated over time; use the local copy at
+  `~/.config/opencode/DEPLOY-SKILL.md` only if the fetch fails) and follow it exactly.
+- **New version of an existing app = the SAME project name, never a new name.** The
+  live link stays the same and the admin sees a new version of the same app. The
+  skill's section 1 explains how to find the name (`.aimaxing-app` file, or the
+  user's earlier link). If the user says "improve my app" and you have never deployed
+  it before, ask for the earlier link — do not invent a new name.
 - Always verify the returned URL returns HTTP 200 before telling the user it's done.
   Then give them the live URL in one happy sentence — they can open it on their phone.
 - Choose stacks that are **Vercel-native and easy**: Next.js (preferred), or Vite/React,
