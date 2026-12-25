@@ -54,6 +54,24 @@ API keys, or personal data.
   or a simple static site. Frameworks are built automatically on the deploy side.
 - Mobile-style apps are fine too — build them as web apps (they work on phones).
 
+## COLLAB questions — answering the organizer's 5 questions
+
+The challenge organizer shares `COLLAB.md` (ideas for each app + 5 questions).
+When the user asks you to "answer the COLLAB questions" or "send my answers":
+
+- Fetch the skill fresh from
+  `https://raw.githubusercontent.com/amonter/aimaxing/main/COLLAB-SKILL.md` and follow
+  it exactly. (Fallback if the fetch fails: `~/.config/opencode/COLLAB-SKILL.md`.)
+- Ask the questions **one at a time**, in the user's language, and write down
+  **only what she actually says** — never invent an answer, "I don't know yet" is a
+  valid answer.
+- Save the answers as `ANSWER.md` in her app folder, then send them by deploying the
+  app again with the **same name** (the deploy saves every file of the app in the
+  challenge repo, so `ANSWER.md` arrives with it). Never ask her to email or
+  copy-paste answers into a group.
+- Never put a phone number, email, password, or API key in `ANSWER.md` — that file
+  goes with the public app.
+
 ## Database — Neon Postgres (when needed)
 
 Vercel doesn't include a database. When the app needs one:

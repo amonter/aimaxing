@@ -5,7 +5,9 @@
 > can expose.
 >
 > 🤝 **Girls — next step:** read **[COLLAB.md](COLLAB.md)** — what your app can give
-> other agents, how it can work with the other apps, and 5 questions for you.
+> other agents, how it can work with the other apps, and 5 questions for you. To
+> answer them: tell your agent **"Ask me the 5 questions from COLLAB.md and send my
+> answers."** (skill: [COLLAB-SKILL.md](COLLAB-SKILL.md))
 
 > ## 💻 Old or slow laptop? (or OpenCode won't install)
 >

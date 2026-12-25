@@ -398,10 +398,41 @@ English. Short answers are good.
 
 ---
 
+## How to send your answers (simple)
+
+You do **not** need to copy and paste anything. You do **not** need to email.
+
+Just tell your agent:
+
+> **"Ask me the 5 questions from COLLAB.md and send my answers."**
+
+Your agent will:
+
+1. ask you the questions — **one question at a time**
+2. write your answers in a file called `ANSWER.md` in your app folder
+3. deploy your app again with the **same name** — the same deploy you always do
+
+The deploy saves `ANSWER.md` in your app folder on the challenge side, so the
+organizer can read it. **Nothing else changes.** Your link stays the same.
+
+Two small things to know:
+
+- Answer in **your own language**, in your own words. Short is good.
+- **Do not write private things** in the answers — no phone number, no email, no
+  password, no key. Only what you want the organizer to read.
+
+If you have never deployed your app yet, deploy it first. Then send the answers.
+
+If the send fails, your answers are still on your computer in `ANSWER.md`. Tell the
+organizer in the WhatsApp group and nothing is lost.
+
+---
+
 ## What happens next
 
-- Read this file. Answer the 5 questions for **your** app.
-- Pick **one** idea. Only one. One small thing.
+- Read this file.
+- Tell your agent: **"Ask me the 5 questions from COLLAB.md and send my answers."**
+- Pick **one** idea from your answers. Only one. One small thing.
 - We build it together. Then we deploy it again, **with the same name**, so the link
   stays the same.
 - Then we do it again.
