@@ -17,9 +17,10 @@ it.
 
 ## Why this matters
 
-Most hackathon output dies at the demo. These are not wireframes: 4 of the apps have
-real backends (auth, database, payments, rate limiting) and most are built for a
-real Afghan user — Dari/Pashto first, offline-first, low-bandwidth, no credit card.
+Most hackathon output dies at the demo. These are not wireframes: three of the apps
+have full backends (auth, database, payments, rate limiting), two more read and
+write a hosted database, and most are built for a real Afghan user — Dari/Pashto
+first, offline-first, low-bandwidth, no credit card.
 
 The second half of the story is what we are showing partners: **each app is a
 service, not a website.** Every one of them can expose an agentic interface —
@@ -259,31 +260,37 @@ planner agent can schedule around the outage window.
 
 ---
 
-### 14. FINDIT — lost and found
+### 14. FINDIT — School Lost & Found
 **Builder:** Tahmina Akrami · https://findit-lost-and-found.vercel.app
 
-**What it does:** Lost-and-found for Kabul — report something lost, report something
-found, and get matched.
+**What it does:** A school lost-and-found: report a found item, search for a lost
+one, and claim your belongings. Accounts, item browse, posting.
 
-**Unique value prop:** A matching problem, which is exactly what an agent can do
-better than a bulletin board: two people describing the same bag in different words.
+**Unique value prop:** A school, not a city — the smallest possible trust circle, so
+a single lost bag actually gets back to its owner. A matching problem an agent can
+do better than a bulletin board: two people describing the same bag in different
+words.
 
 **Agentic service:** `report_lost(description)` / `match_found(description) → candidate
-matches`. **Status:** live, source intake pending.
+matches`. **Status:** live; source intake pending (ask the fellow for the zip).
 
 ---
 
-### 15. NEGAAR Carpet AI
+### 15. NEGAAR Carpet AI — V2
 **Builder:** Negar Rezaee · https://negaar-v2.vercel.app
 
-**What it does:** AI for Afghan carpets — design and pattern work for one of
-Afghanistan's signature crafts.
+**What it does:** A marketing landing page plus an AI carpet design studio preview
+for an Afghan carpet business — pattern families (Baluchi, Bokhara, Herati,
+Turkmen), sample variation images, heritage story. Bilingual English / Persian.
+Studio at `/studio.html`.
 
 **Unique value prop:** Heritage craft plus AI, in the category with real export
-value. Moved to its own repository (the founder's canonical source) and developed
-there.
+value: a producer can show a customer a pattern and a variation instead of a photo
+of a rug.
 
-**Agentic service:** ordered pattern / design generation for carpet producers.
+**Agentic service:** pattern / design variation generation for carpet producers.
+**Status:** static site (no backend yet), canonical source is the separate private
+repo `amonter/negaar-v2`.
 
 ---
 
